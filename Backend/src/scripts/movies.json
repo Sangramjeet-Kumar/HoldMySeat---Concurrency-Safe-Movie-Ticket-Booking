@@ -1,0 +1,242 @@
+[
+  {
+    "id": "king",
+    "title": "King",
+    "rating": "8.2",
+    "votes": "92.5K",
+    "genre": [
+      "Action",
+      "Thriller"
+    ],
+    "languages": [
+      "Hindi",
+      "Tamil",
+      "Telugu"
+    ],
+    "certification": "UA16+",
+    "duration": "3h 8m",
+    "format": [
+      "2D",
+      "4DX"
+    ],
+    "releaseDate": "2026-12-24",
+    "description": "An underworld power struggle forces King to question the loyalties of everyone around him.",
+    "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/king-et00455480-1797933186.jpg"
+  },
+  {
+    "id": "avengers-doomsday",
+    "title": "Avengers: Doomsday",
+    "rating": "8.3",
+    "votes": "329K",
+    "genre": [
+      "Action",
+      "Adventure",
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil",
+      "Telugu"
+    ],
+    "certification": "UA13+",
+    "duration": "2h 31m",
+    "format": [
+      "2D",
+      "3D",
+      "4DX"
+    ],
+    "releaseDate": "2026-12-17",
+    "description": "Heroes from different universes must find a way to fight together when a single threat puts all their worlds at risk.",
+    "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/avengers-doomsday-et00439706-1796383342.jpg"
+  },
+  {
+    "id": "dune-part-three",
+    "title": "Dune: Part Three",
+    "rating": "8.7",
+    "votes": "22.4K",
+    "genre": [
+      "Action",
+      "Adventure",
+      "Drama",
+      "Sci-Fi"
+    ],
+    "languages": [
+      "English",
+      "Hindi"
+    ],
+    "certification": "UA16+",
+    "duration": "2h 30m",
+    "format": [
+      "2D",
+      "4DX"
+    ],
+    "releaseDate": "2026-12-18",
+    "description": "Years after taking the throne, Paul Atreides faces a conspiracy that could undo his empire and tear his family apart.",
+    "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/dune-part-three-et00491771-1796981405.jpg"
+  },
+  {
+    "id": "eetha",
+    "title": "Eetha",
+    "rating": "9.3",
+    "votes": "103K",
+    "genre": [
+      "Drama",
+      "Musical"
+    ],
+    "languages": [
+      "Hindi"
+    ],
+    "certification": "UA16+",
+    "duration": "2h 52m",
+    "format": [
+      "2D"
+    ],
+    "releaseDate": "2026-12-04",
+    "description": "A Lavani dancer builds a career across four decades of heartbreak, rivalry and changing fortunes.",
+    "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/eetha-et00502500-1796366075.jpg"
+  },
+  {
+    "id": "ramayana",
+    "title": "Ramayana",
+    "rating": "9.1",
+    "votes": "626K",
+    "genre": [
+      "Action",
+      "Adventure",
+      "Drama"
+    ],
+    "languages": [
+      "Hindi",
+      "Kannada",
+      "Telugu",
+      "Tamil",
+      "Malayalam"
+    ],
+    "certification": "U",
+    "duration": "3h 15m",
+    "format": [
+      "2D",
+      "3D",
+      "4DX"
+    ],
+    "releaseDate": "2026-11-05",
+    "description": "The paths of Rama, the exiled prince of Ayodhya, and Ravana, the king of Lanka, converge in a struggle over duty, family and power.",
+    "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/ramayana-et00451914-1793772172.jpg"
+  },
+  {
+    "id": "irandu-vaanan",
+    "title": "Irandu Vaanam",
+    "rating": "9.7",
+    "votes": "57.2K",
+    "genre": [
+      "Drama",
+      "Romance"
+    ],
+    "languages": [
+      "Tamil"
+    ],
+    "certification": "UA13+",
+    "duration": "2h 38m",
+    "format": [
+      "2D"
+    ],
+    "releaseDate": "2026-12-25",
+    "description": "Jeeva and Kayal meet unexpectedly in Kodaikanal. As they grow closer, a chance encounter changes the course of their lives.",
+    "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/irandu-vaanan-et00518849-1790241926.jpg"
+  },
+  {
+    "id": "yeh-prem-mol-liya",
+    "title": "Yeh Prem Mol Liya",
+    "rating": "8.1",
+    "votes": "18.8K",
+    "genre": [
+      "Drama",
+      "Family",
+      "Musical",
+      "Romance"
+    ],
+    "languages": [
+      "Hindi"
+    ],
+    "certification": "UA13+",
+    "duration": "2h 53m",
+    "format": [
+      "2D"
+    ],
+    "releaseDate": "2026-11-27",
+    "description": "Two people must decide how much they are willing to give up for love when family expectations get in the way.",
+    "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/yeh-prem-mol-liya-et00496261-1797178101.jpg"
+  },
+  {
+    "id": "amba",
+    "title": "Amba",
+    "rating": "9.5",
+    "votes": "4.5K",
+    "genre": [
+      "Drama"
+    ],
+    "languages": [
+      "Gujarati"
+    ],
+    "certification": "UA16+",
+    "duration": "2h 5m",
+    "format": [
+      "2D"
+    ],
+    "releaseDate": "2026-12-11",
+    "description": "A filmmaker and a forest officer follow the connection between a young woman and a lion in the forests of Gir.",
+    "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/amba-et00514117-1795518025.jpg"
+  },
+  {
+    "id": "reality",
+    "title": "Reality",
+    "rating": null,
+    "votes": "138K",
+    "genre": [
+      "Comedy",
+      "Family",
+      "Romance"
+    ],
+    "languages": [
+      "Telugu"
+    ],
+    "certification": "UA16+",
+    "duration": "2h 44m",
+    "format": [
+      "2D"
+    ],
+    "releaseDate": "2026-12-25",
+    "description": "Aanandam dreams of a quiet wedding. A politician with plans of his own turns the celebration into a very public affair.",
+    "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/reality-et00526620-1797247990.jpg"
+  },
+  {
+    "id": "jumanji-open-world",
+    "title": "Jumanji: Open World",
+    "rating": null,
+    "votes": "111K",
+    "genre": [
+      "Action",
+      "Adventure",
+      "Comedy",
+      "Fantasy"
+    ],
+    "languages": [
+      "English",
+      "Hindi",
+      "Tamil",
+      "Telugu"
+    ],
+    "certification": "UA16+",
+    "duration": "2h 1m",
+    "format": [
+      "2D",
+      "3D",
+      "4DX"
+    ],
+    "releaseDate": "2026-12-31",
+    "description": "The world of Jumanji spills out of the game. This time the players must tackle its traps and wild animals on their own turf.",
+    "posterUrl": "https://assets-in.bmscdn.com/iedb/movies/images/mobile/thumbnail/xlarge/jumanji-open-world-et00493813-1796886347.jpg"
+  }
+]

@@ -47,12 +47,12 @@ const Footer = () => {
       <div className="border-t border-gray-600">
 
         <p className="text-center text-xs px-4 pt-3 pb-2">
-          Copyright 2025 © bookMyScreen Pvt Ltd. Ltd. All Rights Reserved.
+          Copyright © 2026 HoldMySeat. All Rights Reserved.
         </p>
 
         <p className="text-center text-xs px-4 pb-3 max-w-5xl mx-auto">
           The content and images used on this site are copyright protected
-          and copyrights vests with the respective owners. The usage of the
+          and copyrights vest with the respective owners. The usage of the
           content and images on this website is intended to promote the
           works and no endorsement of the artist shall be implied.
         </p>

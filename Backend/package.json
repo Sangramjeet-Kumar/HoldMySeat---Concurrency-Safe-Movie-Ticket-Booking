@@ -2,13 +2,12 @@
   "name": "holdmyseat",
   "version": "1.0.0",
   "description": "Movie Booking System",
-  "main": "index.js",
+  "main": "dist/server.js",
   "scripts": {
     "dev": "nodemon",
     "build": "tsc",
-    "start": "node dist/server.ts",
-    "seed:theaters": "ts-node src/scripts/seed-theaters.ts",
-    "seed:movies": "ts-node src/scripts/seed-movies.ts"
+    "start": "node dist/server.js",
+    "test": "npm run build && node --test test/*.test.cjs"
   },
   "author": "ProgrammingWithAmrit",
   "license": "ISC",

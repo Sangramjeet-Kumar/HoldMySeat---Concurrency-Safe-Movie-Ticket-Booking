@@ -1,30 +1,73 @@
-@import "tailwindcss";
-@import "slick-carousel/slick/slick.css";
-@import "slick-carousel/slick/slick-theme.css";
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss" source(none);
+@source "./**/*.jsx";
 
-body {
-  overflow-x: hidden;
+:root {
+  font-family: 'Inter Variable', Arial, sans-serif;
+  color: #1b1d26;
+  background: #f8f8fa;
+  font-size: 15px;
+  --red: #ed1646;
+  --border: #e4e4e9;
+  --muted: #656773;
+  --gap: clamp(16px, 1.8vw, 26px);
 }
-
-.scrollbar-hide {
-  scrollbar-width: none; /* Firefox */
-  -ms-overflow-style: none; /* IE and Edge */
+button, select, a { cursor: pointer; transition: color .16s, background-color .16s, border-color .16s; }
+button:disabled { cursor: not-allowed; opacity: .55; }
+:focus-visible { outline: 3px solid #5b96eb; outline-offset: 2px; }
+h1, h2, h3 { font-weight: 710; line-height: 1.25; letter-spacing: -.03em; }
+h1 { font-size: clamp(26px, 2.5vw, 36px); }
+h2 { font-size: clamp(22px, 2vw, 28px); }
+h3 { font-size: 17px; font-weight: 660; letter-spacing: -.015em; }
+strong { font-weight: 620; }
+main p, dialog p { color: var(--muted); line-height: 1.6; }
+svg { flex-shrink: 0; }
+.wrap { width: min(89%, 1240px); margin-inline: auto; }
+.page, .stack, .home { display: flex; flex-direction: column; gap: 24px; }
+.page { padding-block: 40px 72px; }
+.home { padding-block: 24px 62px; gap: 36px; }
+.stack { gap: 18px; }
+.compact { gap: 6px; }
+.between, .inline, .actions, .wrap-row { display: flex; align-items: center; gap: 8px; }
+.between { justify-content: space-between; }
+.inline { display: inline-flex; }
+.actions, .wrap-row { gap: 14px; flex-wrap: wrap; }
+.primary, .outline, .ghost {
+  display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+  padding: 0 22px; min-height: 45px; border-radius: 8px;
+  font-size: 15px; font-weight: 620; white-space: nowrap;
 }
-.scrollbar-hide::-webkit-scrollbar {
-  display: none; /* Chrome, Safari, Opera */
-}
-
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: scale(0.95);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1);
-  }
-}
-.animate-fadeIn {
-  animation: fadeIn 0.2s ease-out;
+.primary { background: var(--red); color: white; }
+.primary:hover:not(:disabled) { background: #cf0936; }
+.ghost { color: white; border: 1px solid #ffffff94; background: #ffffff0a; }
+.ghost:hover { background: #ffffff24; }
+.outline { border: 1px solid #dadbe2; background: white; }
+.accent, [role=alert] { color: #e00d3c; font-weight: 550; }
+.accent:hover { color: #a9082d; }
+.outline:hover, .outline[aria-pressed=true] { color: var(--red); border-color: var(--red); }
+.panel, .show-list, .venues a { background: white; border: 1px solid var(--border); border-radius: 14px; padding: 26px; }
+.empty { min-height: 45vh; display: grid; justify-items: center; align-content: center; gap: 24px; padding: 24px; text-align: center; }
+.empty > svg { font-size: 40px; color: var(--red); }
+.scrollbar-hide { scrollbar-width: none; }
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+dialog { border-radius: 16px; margin: auto; width: min(440px, 94vw); color: inherit; }
+dialog::backdrop { background: #10142188; backdrop-filter: blur(3px); }
+body:has(dialog[open]) { overflow: hidden; }
+.dialog-body { display: grid; gap: 24px; padding: 30px; }
+.dialog-body h2 { font-size: 22px; }
+.dialog-body .between button { padding: 5px; font-size: 21px; }
+label { display: grid; gap: 7px; font-weight: 550; }
+input, select { font: inherit; font-weight: 420; background: white; border: 1px solid #d9dbe2; border-radius: 8px; width: 100%; padding: 11px 14px; }
+input::placeholder { color: #82838e; }
+select { font-size: 14px; width: auto; }
+@media (max-width: 760px) {
+  :root { font-size: 14px; --gap: 14px; }
+  .wrap { width: calc(100% - 32px); }
+  .home { gap: 25px; padding-block: 16px 40px; }
+  .page { padding-block: 24px 40px; gap: 20px; }
+  .primary, .ghost, .outline { padding: 0 14px; min-height: 41px; font-size: 14px; gap: 7px; }
+  .actions { gap: 10px; }
+  .panel, .show-list, .venues a { padding: 16px; }
+  .dialog-body { padding: 22px; }
+  h2 { font-size: 20px; }
+  h3 { font-size: 15px; }
 }
